@@ -4,8 +4,7 @@ CODTECH Internship Task 4: Load Testing - Performance and stress testing of web 
 
 ## 🎬 Live Demo
 
-**[View Interactive Demo](https://htmlpreview.github.io/?https://github.com/wasimahamadsamani/task-4-load-testing-gatling/blob/main/LOAD-TEST-DEMO.html)**
-
+**[View Interactive Demo](https://htmlpreview.github.io/?https://github.com/Anjrag2308/task-4-load-testing-gatling/blob/main/LOAD-TEST-DEMO.html)**
 ## Project Overview
 
 A comprehensive load testing framework using Apache Gatling for performance and stress testing web applications. This project demonstrates industry-standard load testing practices with multiple test scenarios ranging from basic load tests to extreme stress tests.
@@ -126,7 +125,7 @@ Validate performance requirements:
 
 ### Step 1: Clone Repository
 ```bash
-git clone https://github.com/wasimahamadsamani/task-4-load-testing-gatling.git
+git clone https://github.com/Anjrag2308/task-4-load-testing-gatling.git
 cd task-4-load-testing-gatling
 ```
 
